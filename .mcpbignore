@@ -1,0 +1,9 @@
+test/
+.github/
+.gitignore
+.gitattributes
+*.mcpb
+README.md
+CHANGELOG.md
+CONTRIBUTING.md
+SECURITY.md

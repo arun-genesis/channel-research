@@ -1,0 +1,20 @@
+{
+  "name": "channel-research",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Looks up public YouTube videos, channels and comments through YouTube's free official API. Read-only.",
+  "license": "MIT",
+  "author": "arun-genesis",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arun-genesis/channel-research.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "pack": "npx @anthropic-ai/mcpb pack . channel-research.mcpb"
+  }
+}

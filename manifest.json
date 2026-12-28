@@ -1,0 +1,74 @@
+{
+  "manifest_version": "0.3",
+  "name": "channel-research",
+  "display_name": "Channel Research",
+  "version": "1.0.0",
+  "description": "Looks up public YouTube videos, channels and comments through YouTube's free official API. Read-only.",
+  "author": {
+    "name": "arun-genesis",
+    "url": "https://github.com/arun-genesis"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arun-genesis/channel-research"
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ],
+      "env": {
+        "YOUTUBE_API_KEY": "${user_config.api_key}"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "search_videos",
+      "description": "Searches YouTube, with views, channel size and format"
+    },
+    {
+      "name": "channel_videos",
+      "description": "A channel's latest uploads, each compared with its usual video"
+    },
+    {
+      "name": "get_channels",
+      "description": "Subscribers, views and video counts for channels"
+    },
+    {
+      "name": "get_videos",
+      "description": "Full public details of videos"
+    },
+    {
+      "name": "get_comments",
+      "description": "Top-level comments on a video"
+    },
+    {
+      "name": "popular_videos",
+      "description": "YouTube's most popular chart for a country"
+    }
+  ],
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "YouTube API key",
+      "description": "Paste the key from Google Cloud here. It is only sent to Google.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "compatibility": {
+    "platforms": [
+      "win32",
+      "darwin",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=20"
+    }
+  }
+}
